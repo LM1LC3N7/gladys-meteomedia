@@ -41,3 +41,4 @@
 - [ ] Nowcast-like "rain in the next hour" trigger from the radar.
 - [ ] Map MétéoMédia `pressure.trendKey` once its values are understood
       (1, 2, 3 observed; not used today).
+- 2026-12-08 — Logo: forbidden; https://www.theweathernetwork.com/terms-of-use grants no right to use trademarks or logos without the written consent of Pelmorex; the notice was already there, completed with 'and its logo'; holder kept as written before (Pelmorex Weather Networks (Television) Inc.), the terms page itself names Pelmorex Corp.: TO REVIEW. No THIRD_PARTY_NOTICES.md.

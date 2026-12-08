@@ -10,6 +10,10 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+### Changed
+
+- Docs: trademark notice completed with the logo of MétéoMédia (no logo used: the Weather Network terms grant no right to its trademarks and logos)
+
 ## [0.2.1] - 2026-12-03
 
 ### Security

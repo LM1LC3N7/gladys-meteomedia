@@ -5,7 +5,7 @@
 > utilise les données de son site, dont les
 > [conditions d'utilisation](https://www.meteomedia.com/fr/infos/conditions-dutilisation)
 > réservent l'accès automatisé à un usage personnel et non commercial : vous
-> êtes responsable de les respecter. « MétéoMédia » est une marque déposée de
+> êtes responsable de les respecter. « MétéoMédia » et son logo sont des marques déposées de
 > Pelmorex Weather Networks (Television) Inc., citée uniquement pour désigner
 > le service auquel le connecteur se relie.
 

@@ -5,7 +5,7 @@
 > Weather Network. It uses the data of their website, whose
 > [terms of use](https://www.theweathernetwork.com/terms-of-use) restrict
 > automated access to personal, non-commercial use: you are responsible for
-> complying with them. "MétéoMédia" is a registered trademark of Pelmorex
+> complying with them. "MétéoMédia" and its logo are registered trademarks of Pelmorex
 > Weather Networks (Television) Inc., named only to identify the service the
 > connector talks to.
 
